@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Lovio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- 1️⃣ WELCOME SCREEN -->
+<div id="welcome-screen" class="screen">
+    <h1>💖 LOVIO</h1>
+    <h2>Welcome to Lovio</h2>
+    <p>Find Your Perfect Match</p>
+
+    <button onclick="showLogin()">Login</button>
+    <button onclick="showSignup()">Create Account</button>
+</div>
+
+<!-- 2️⃣ LOGIN SCREEN -->
+<div id="login-screen" class="screen hidden">
+    <h2>Login</h2>
+    <input type="text" placeholder="Email">
+    <input type="password" placeholder="Password">
+    <button onclick="goToProfile()">Login</button>
+</div>
+
+<!-- 3️⃣ SIGNUP SCREEN -->
+<div id="signup-screen" class="screen hidden">
+    <h2>Create Account</h2>
+    <input type="text" placeholder="Email">
+    <input type="password" placeholder="Password">
+    <button onclick="goToProfile()">Sign Up</button>
+</div>
+
+<!-- 4️⃣ PROFILE CREATION -->
+<div id="profile-screen" class="screen hidden">
+    <h2>Create Your Profile</h2>
+    <input type="text" id="user-name" placeholder="Your Name">
+    <input type="number" id="user-age" placeholder="Your Age">
+    <textarea id="user-bio" placeholder="Your Bio"></textarea>
+    <button onclick="saveProfile()">Continue</button>
+</div>
+
+<!-- 5️⃣ MATCH SCREEN -->
+<div id="match-screen" class="screen hidden">
+    <h2>Discover Matches 💕</h2>
+
+    <input type="text" id="search-input" 
+           placeholder="Search by name or interest..." 
+           onkeyup="filterProfiles()">
+
+    <div id="profiles-container" class="profiles-container"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
